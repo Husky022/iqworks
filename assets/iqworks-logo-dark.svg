@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 160" width="296" height="160" role="img" aria-label="IQworks">
+<defs></defs>
+<rect width="296" height="160" fill="#101010"></rect>
+<path d="M 32 48 L 16 48 L 16 116 L 32 116" fill="none" stroke="#FF5B2E" stroke-width="6" stroke-linecap="square"></path>
+<text class="iq" x="30" y="82" fill="#F4F2EC" dominant-baseline="central">IQ</text>
+<path d="M 95 48 L 111 48 L 111 116 L 95 116" fill="none" stroke="#FF5B2E" stroke-width="6" stroke-linecap="square"></path>
+<text class="wk" x="127" y="82" fill="#F4F2EC" dominant-baseline="central">works</text>
+</svg>

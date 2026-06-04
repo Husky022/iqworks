@@ -1,0 +1,1662 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>IQworks — Умные дома на KNX</title>
+<meta name="description" content="IQworks — инженерия умного дома на технологии KNX. Свет, климат, шторы, безопасность в едином сценарии. Проектирование, монтаж, программирование под ключ." />
+<link rel="icon" type="image/svg+xml" href="assets/iqworks-icon-dark.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/styles.css" />
+
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<nav class="nav">
+  <a class="nav-logo" href="#top" aria-label="IQworks">
+    <svg viewBox="0 0 296 160" xmlns="http://www.w3.org/2000/svg">
+      <path d="M 32 48 L 16 48 L 16 116 L 32 116" fill="none" stroke="#FF5B2E" stroke-width="6" stroke-linecap="square"/>
+      <text x="30" y="82" fill="#F4F2EC" dominant-baseline="central" style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:58px;">IQ</text>
+      <path d="M 95 48 L 111 48 L 111 116 L 95 116" fill="none" stroke="#FF5B2E" stroke-width="6" stroke-linecap="square"/>
+      <text x="127" y="82" fill="#F4F2EC" dominant-baseline="central" style="font-family:'Inter',sans-serif;font-weight:600;font-size:54px;letter-spacing:-1.5px;">works</text>
+    </svg>
+  </a>
+  <div class="nav-links">
+    <a href="#why">Почему KNX</a>
+    <a href="#scenarios">Сценарии</a>
+    <a href="#portfolio">Портфолио</a>
+    <a href="#calc">Калькулятор</a>
+    <a href="#process">Процесс</a>
+    <a href="#contact">Контакты</a>
+  </div>
+  <div class="nav-cta">
+    <span class="nav-phone">+7 926 282 19 82</span>
+    <a href="#contact" class="btn btn-primary">Обсудить проект<span class="arr">→</span></a>
+    <button class="nav-burger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-menu">
+  <button class="close" aria-label="Закрыть">×</button>
+  <a href="#why">Почему KNX</a>
+  <a href="#scenarios">Сценарии</a>
+  <a href="#portfolio">Портфолио</a>
+  <a href="#calc">Калькулятор</a>
+  <a href="#process">Процесс</a>
+  <a href="#contact">Контакты</a>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<header class="hero" id="top">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="kicker reveal">Инженерия умного дома · KNX</div>
+    <h1 class="reveal" data-d="1">Умный дом KNX, который работает как один организм</h1>
+    <p class="hero-sub reveal" data-d="2">Свет, климат, шторы и безопасность в едином сценарии на открытом стандарте KNX. Проектируем, монтируем и программируем системы, которые служат десятилетиями.</p>
+    <div class="hero-cta reveal" data-d="3">
+      <a href="#contact" class="btn btn-primary">Рассчитать проект<span class="arr">→</span></a>
+      <a href="#scenarios" class="btn btn-ghost-light">Посмотреть сценарии</a>
+    </div>
+    <div class="hero-stats reveal" data-d="4">
+      <div class="hero-stat"><div class="num"><span data-count="140">0</span><span class="u">+</span></div><div class="lbl">объектов под ключ</div></div>
+      <div class="hero-stat"><div class="num"><span data-count="12">0</span></div><div class="lbl">лет на KNX</div></div>
+      <div class="hero-stat"><div class="num"><span data-count="10">0</span><span class="u">лет</span></div><div class="lbl">гарантия на систему</div></div>
+      <div class="hero-stat"><div class="num"><span data-count="40">0</span><span class="u">+</span></div><div class="lbl">брендов оборудования</div></div>
+    </div>
+  </div>
+  <div class="hero-scroll"><span>Листайте</span><span class="line"></span></div>
+</header>
+
+<!-- ===================== TRUST ===================== -->
+<section class="trust">
+  <div class="trust-inner">
+    <span class="trust-label">Работаем на оборудовании</span>
+    <div class="trust-logos">
+      <span>ABB</span><span>Gira</span><span>JUNG</span><span>Basalte</span><span>Schneider</span><span>Theben</span><span>Zennio</span>
+    </div>
+  </div>
+</section>
+
+<main id="main">
+
+<!-- ===================== WHY KNX ===================== -->
+<section class="section section-light" id="why">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">Почему KNX</div>
+      <h2>Не «умные» гаджеты, а инженерная система</h2>
+      <p>KNX — открытый мировой стандарт автоматизации зданий. Никакой привязки к одному производителю, никаких облаков-посредников. Система живёт в вашем доме и подчиняется только вам.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="no">01</div>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Открытый стандарт</h3>
+        <p>Более 500 производителей, единый протокол с 1990 года. Оборудование разных брендов работает вместе и взаимозаменяемо.</p>
+      </div>
+      <div class="why-card reveal" data-d="1">
+        <div class="no">02</div>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M4 10l8-6 8 6v10M9 20v-6h6v6"/></svg></div>
+        <h3>Работает без интернета</h3>
+        <p>Логика хранится в шине, а не в облаке. Свет, климат и шторы продолжают работать, даже если связь с миром пропала.</p>
+      </div>
+      <div class="why-card reveal" data-d="2">
+        <div class="no">03</div>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>Десятилетия службы</h3>
+        <p>Промышленная надёжность и срок жизни 20+ лет. Систему легко расширять и перенастраивать без замены проводки.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="no">04</div>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></div>
+        <h3>Экономия до 30%</h3>
+        <p>Умное управление светом, отоплением и климатом снижает расходы на энергию. Дом не тратит ресурсы впустую.</p>
+      </div>
+      <div class="why-card reveal" data-d="1">
+        <div class="no">05</div>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <h3>Безопасность по-настоящему</h3>
+        <p>Протечки, движение, открытые окна, имитация присутствия. Дом сам реагирует и оповещает вас о любом событии.</p>
+      </div>
+      <div class="why-card reveal" data-d="2">
+        <div class="no">06</div>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <h3>Один интерфейс</h3>
+        <p>Настенные панели, выключатели, смартфон или голос. Любой сценарий — одним касанием, понятно даже гостям.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SCENARIOS DEMO ===================== -->
+<section class="section section-dark" id="scenarios">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">Сценарии · живое демо</div>
+      <h2>Один тап — и дом меняется целиком</h2>
+      <p>Выберите сценарий на панели справа и посмотрите, как синхронно реагируют свет, климат, шторы и охрана. Это не картинка — это логика, которую мы программируем под ваш уклад жизни.</p>
+    </div>
+
+    <div class="demo-wrap reveal" id="demo">
+      <!-- SCENE: living room apartment -->
+      <div class="scene">
+        <div class="room">
+          <div class="wall"></div>
+          <div class="ceiling"></div>
+          <div class="cove" data-el="cove"></div>
+          <div class="spots">
+            <div class="spot" data-spot="0"><div class="beam"></div></div>
+            <div class="spot" data-spot="1"><div class="beam"></div></div>
+            <div class="spot" data-spot="2"><div class="beam"></div></div>
+            <div class="spot" data-spot="3"><div class="beam"></div></div>
+            <div class="spot" data-spot="4"><div class="beam"></div></div>
+          </div>
+
+          <div class="windows">
+            <div class="win">
+              <div class="view" data-view></div>
+              <div class="mv"></div><div class="mh"></div>
+              <div class="blind" data-blind="0"><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div></div>
+            </div>
+            <div class="win">
+              <div class="view" data-view></div>
+              <div class="mv"></div><div class="mh"></div>
+              <div class="blind" data-blind="1"><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div></div>
+            </div>
+            <div class="win">
+              <div class="view" data-view></div>
+              <div class="mv"></div><div class="mh"></div>
+              <div class="blind" data-blind="2"><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div><div class="slat"></div></div>
+            </div>
+          </div>
+
+          <div class="pendant"><div class="cord"></div><div class="bulb" data-el="pendant"></div></div>
+
+          <div class="tv" data-el="tv">
+            <div class="screen"><div class="feed" data-el="tvfeed"></div></div>
+            <div class="standby"></div>
+          </div>
+
+          <div class="floor"></div>
+          <div class="console"></div>
+          <div class="sofa">
+            <div class="arm l"></div>
+            <div class="arm r"></div>
+            <div class="back"></div>
+            <div class="seat"></div>
+            <div class="cushion c1"></div>
+            <div class="cushion c2"></div>
+          </div>
+          <div class="floorleds" data-el="floorleds">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="floorlamp"><div class="pole"></div><div class="shade" data-el="floorlamp"></div></div>
+
+          <div class="wall-amb" data-el="amb"></div>
+        </div>
+
+        <div class="scene-chips"></div>
+        <div class="scene-time"><div class="t">19:45</div><div class="d">Будний день</div></div>
+      </div>
+
+      <!-- PANEL -->
+      <div class="panel">
+        <div class="panel-head">
+          <span class="title">IQworks · Apartment</span>
+          <span class="status"><span class="d"></span>Online</span>
+        </div>
+        <h3>Сценарий · Вечер</h3>
+        <div class="room-name">Гостиная-кухня · 86 м²</div>
+
+        <div class="scenes">
+          <button class="scene-btn" data-scene="morning"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg><span>Утро</span></button>
+          <button class="scene-btn" data-scene="day"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4 4l2 2M18 18l2 2M20 4l-2 2M6 18l-2 2"/></svg><span>День</span></button>
+          <button class="scene-btn" data-scene="evening"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 18a5 5 0 0 0-10 0"/><path d="M12 2v7M4.2 10.2l1.4 1.4M1 18h2M21 18h2M18.4 11.6l1.4-1.4M23 22H1"/></svg><span>Вечер</span></button>
+          <button class="scene-btn" data-scene="night"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span>Ночь</span></button>
+          <button class="scene-btn" data-scene="cinema"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M10 9l5 3-5 3z"/></svg><span>Кино</span></button>
+          <button class="scene-btn" data-scene="away"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span>Охрана</span></button>
+        </div>
+
+        <div class="panel-body">
+          <div class="ctl-group">
+            <div class="glabel"><span>Группы света</span><span class="gstate" data-el="lights-state">3 / 4 вкл</span></div>
+            <div class="lights">
+              <button class="light-btn on" data-light="spots"><svg class="li" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg><span class="ln">Потолок</span><span class="lv">60%</span></button>
+              <button class="light-btn on" data-light="cove"><svg class="li" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M5 8v8M19 8v8M3 16h18"/></svg><span class="ln">Подсветка</span><span class="lv">45%</span></button>
+              <button class="light-btn on" data-light="pendant"><svg class="li" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M8 12a4 4 0 0 1 8 0c0 2-2 3-2 5h-4c0-2-2-3-2-5z"/></svg><span class="ln">Кухня</span><span class="lv">70%</span></button>
+              <button class="light-btn" data-light="floorlamp"><svg class="li" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8l2 7H6zM12 11v9M8 20h8"/></svg><span class="ln">Торшер</span><span class="lv">выкл</span></button>
+              <button class="light-btn on" data-light="floorleds"><svg class="li" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M6 18v-2M10 18v-3M14 18v-3M18 18v-2"/></svg><span class="ln">Дежурный</span><span class="lv">20%</span></button>
+            </div>
+          </div>
+
+          <div class="ctl-group">
+            <div class="glabel"><span>Климат · 2 зоны</span><span class="gstate" data-el="climate-state">Комфорт</span></div>
+            <div class="zones">
+              <div class="zone"><div class="zn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>Гостиная</div><div class="zt" data-el="z1t">22.0<span class="u">°</span></div><div class="zm" data-el="z1m">Отопление</div></div>
+              <div class="zone"><div class="zn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>Спальня</div><div class="zt" data-el="z2t">20.5<span class="u">°</span></div><div class="zm" data-el="z2m">Эко</div></div>
+            </div>
+          </div>
+
+          <div class="ctl-group">
+            <div class="glabel"><span>Устройства</span><span class="gstate" data-el="dev-state">2 активны</span></div>
+            <div class="devices">
+              <button class="dev-btn" data-dev="tv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span>ТВ</span></button>
+              <button class="dev-btn on" data-dev="blinds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M4 8h16M4 13h16M4 18h16"/></svg><span>Шторы</span></button>
+              <button class="dev-btn on" data-dev="security"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Охрана</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PORTFOLIO ===================== -->
+<section class="section section-paper2" id="portfolio">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">Портфолио</div>
+      <h2>Объекты, где живёт инженерия IQworks</h2>
+      <p>От квартир до загородных резиденций.</p>
+    </div>
+
+    <div class="pf-filters reveal">
+      <button class="pf-filter active" data-cat="all">Все объекты</button>
+      <button class="pf-filter" data-cat="apartment">Квартиры</button>
+      <button class="pf-filter" data-cat="house">Дома</button>
+      <button class="pf-filter" data-cat="public">Общественные</button>
+    </div>
+
+    <div class="pf-grid reveal">
+      <a class="pf-item" data-cat="apartment" href="object.html?id=kvartira-red-side">
+        <span class="pf-tag">Квартира</span>
+        <img src="assets/objects/RS-main.jpg" alt="Квартира в ЖК Red Side" loading="lazy" />
+        <div class="meta"><div class="t">Квартира в ЖК Red Side</div><div class="s">80 м² · 2 зоны · 5 сценариев</div></div>
+      </a>
+      <a class="pf-item" data-cat="apartment" href="object.html?id=serebryany-park">
+        <span class="pf-tag">Квартира</span>
+        <img src="assets/objects/SP-main.jpg" alt="Квартира в ЖК Серебряный парк" loading="lazy" />
+        <div class="meta"><div class="t">Квартира в ЖК «Серебряный парк»</div><div class="s">185 м² · Ekinex латунь · свет, климат, шторы</div></div>
+      </a>
+      <a class="pf-item" data-cat="apartment" href="object.html?id=spb-moskovskie-vorota">
+        <span class="pf-tag">Квартира</span>
+        <img src="assets/objects/SPB-main.jpg" alt="Квартира в ЖК Московские ворота" loading="lazy" />
+        <div class="meta"><div class="t">Квартира в ЖК «Московские ворота»</div><div class="s">150 м² · ThinKNX · полный функционал, сауна</div></div>
+      </a>
+      <a class="pf-item" data-cat="house" href="object.html?id=dom-mo-1200">
+        <span class="pf-tag">Дом</span>
+        <img src="assets/objects/GH-main.jpg" alt="Дом 1200 м², Подмосковье" loading="lazy" />
+        <div class="meta"><div class="t">Дом 1200 м², Подмосковье</div><div class="s">1200 м² · 17 климат-зон · iRidium + Алиса</div></div>
+      </a>
+      <a class="pf-item" data-cat="apartment" href="object.html?id=kvartira-centr-bo">
+        <span class="pf-tag">Квартира</span>
+        <img src="assets/objects/thumb_4.jpg" alt="Квартира в центре Москвы" loading="lazy" />
+        <div class="meta"><div class="t">Квартира в центре Москвы</div><div class="s">220 м² · Bang &amp; Olufsen · Control4 + голос</div></div>
+      </a>
+      <a class="pf-item" data-cat="public" href="object.html?id=schitovoe-oborudovanie">
+        <span class="pf-tag">Щит</span>
+        <img src="assets/objects/sc1.jpg" alt="Щитовое оборудование" loading="lazy" />
+        <div class="meta"><div class="t">Щитовое оборудование и примеры сборки</div><div class="s">Собираем по всем правилам, с качественными материалами</div></div>
+      </a>
+          </div>
+  </div>
+</section>
+
+<!-- ===================== PROCESS ===================== -->
+<section class="section section-light" id="process">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">Как мы работаем</div>
+      <h2>Прозрачный путь от идеи до сданной системы</h2>
+      <p>Подключаемся на этапе проекта — тогда автоматизация ложится в инженерию дома без компромиссов и переделок.</p>
+    </div>
+    <div class="proc reveal">
+      <div class="proc-step"><div class="dot"></div><div class="no">01</div><h3>Бриф и аудит</h3><p>Изучаем образ жизни, планировки и пожелания. Определяем зоны, сценарии и бюджет.</p></div>
+      <div class="proc-step"><div class="dot"></div><div class="no">02</div><h3>Проект и смета</h3><p>Готовим инженерный проект, схемы щитов и точную спецификацию оборудования.</p></div>
+      <div class="proc-step"><div class="dot"></div><div class="no">03</div><h3>Монтаж и пусконаладка</h3><p>Собираем щиты, прокладываем шину, программируем логику и сценарии под вас.</p></div>
+      <div class="proc-step"><div class="dot"></div><div class="no">04</div><h3>Эксплуатация</h3><p>Мы остаёмся на связи, если что-то пойдёт не так.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CALCULATOR ===================== -->
+<section class="section section-paper2" id="calc">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">Калькулятор · оценка «на глаз»</div>
+      <h2>Сколько примерно стоит умный дом</h2>
+      <p>Прикидка бюджета «под ключ» по площади, типу объекта и набору систем. Это очень грубая оценка для ориентира — реальная цифра считается только после обсуждения проекта.</p>
+    </div>
+
+    <div class="calc reveal" id="calc-widget">
+      <div class="calc-controls">
+        <div class="calc-field">
+          <div class="clabel"><span class="name">Площадь объекта</span><span class="val" data-el="area-val">120 м²</span></div>
+          <input type="range" class="calc-range" id="calc-area" min="40" max="1000" step="10" value="120" />
+        </div>
+
+        <div class="calc-field">
+          <div class="clabel"><span class="name">Тип объекта</span></div>
+          <div class="seg-row" data-group="type">
+            <button data-val="apartment" data-k="1" class="active">Квартира</button>
+            <button data-val="house" data-k="1.12">Дом</button>
+          </div>
+        </div>
+
+        <div class="calc-field">
+          <div class="clabel"><span class="name">Уровень оснащения</span></div>
+          <div class="seg-row" data-group="level">
+            <button data-val="basic" data-k="1" class="active">Базовый</button>
+            <button data-val="comfort" data-k="1.5">Комфорт</button>
+            <button data-val="premium" data-k="2.2">Премиум</button>
+          </div>
+        </div>
+
+        <div class="calc-field">
+          <div class="clabel"><span class="name">Системы</span></div>
+          <div class="opt-grid" data-group="systems">
+            <div class="opt on" data-sys="light" data-rub="3200">
+              <span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-11"/></svg></span>
+              <svg class="oi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1h6c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2z"/></svg>
+              <span class="on-name">Освещение</span>
+            </div>
+            <div class="opt on" data-sys="climate" data-rub="3800">
+              <span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-11"/></svg></span>
+              <svg class="oi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>
+              <span class="on-name">Климат</span>
+            </div>
+            <div class="opt on" data-sys="blinds" data-rub="2600">
+              <span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-11"/></svg></span>
+              <svg class="oi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M4 8h16M4 13h16M4 18h16"/></svg>
+              <span class="on-name">Шторы</span>
+            </div>
+            <div class="opt" data-sys="security" data-rub="2400">
+              <span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-11"/></svg></span>
+              <svg class="oi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span class="on-name">Безопасность</span>
+            </div>
+            <div class="opt" data-sys="av" data-rub="3000">
+              <span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-11"/></svg></span>
+              <svg class="oi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              <span class="on-name">Мультирум / AV</span>
+            </div>
+            <div class="opt" data-sys="access" data-rub="1800">
+              <span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-11"/></svg></span>
+              <svg class="oi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span class="on-name">Доступ / домофон</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="calc-result">
+        <span class="rapprox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>Очень примерно</span>
+        <span class="rk">Порядок цифр «под ключ»</span>
+        <div class="ramount" data-el="amount">— ₽</div>
+        <div class="rrange" data-el="range">оборудование + работы + ПНР</div>
+        <div class="rbreak">
+          <div class="rrow"><span class="rl"><span class="rb"></span>Оборудование KNX</span><span class="rv" data-el="b-eq">—</span></div>
+          <div class="rrow"><span class="rl"><span class="rb"></span>Монтаж и кабель</span><span class="rv" data-el="b-mount">—</span></div>
+          <div class="rrow"><span class="rl"><span class="rb"></span>Проект и программирование</span><span class="rv" data-el="b-prog">—</span></div>
+        </div>
+        <div class="rcta">
+          <a href="#contact" class="btn btn-primary">Запросить точную смету<span class="arr">→</span></a>
+          <div class="rnote">Это грубая прикидка для ориентира, а не оферта. Разброс реальной стоимости легко ±30–50%: всё зависит от архитектуры объекта, выбранных брендов, глубины автоматизации и сложности сценариев. Точную смету посчитаем после консультации.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LEAD / CONTACT ===================== -->
+<section class="section section-dark" id="contact">
+  <div class="container">
+    <div class="lead">
+      <div class="lead-info reveal">
+        <div class="kicker">Заявка на проект</div>
+        <h2>Обсудим ваш дом</h2>
+        <p>Оставьте заявку — проведём бесплатную консультацию, оценим объект и подготовим предварительную смету за 3 рабочих дня.</p>
+        <div class="lead-contacts">
+          <div class="lead-contact">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div><div class="k">Телефон</div><div class="v">+7 926 282 19 82</div></div>
+          </div>
+          <div class="lead-contact">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div>
+            <div><div class="k">Почта</div><div class="v">info@iqworks.ru</div></div>
+          </div>
+          <div class="lead-contact">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="k">Шоурум</div><div class="v">Москва, Зеленый проспект 5/12с1</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal" data-d="1">
+        <form class="form" id="leadForm" action="" method="post">
+          {% csrf_token %}
+          <input type="hidden" name="audience" id="audienceField" value="Владелец" />
+          <div class="field">
+            <label>Я —</label>
+            <div class="seg">
+              <button type="button" class="active">Владелец</button>
+              <button type="button">Архитектор</button>
+              <button type="button">Дизайнер</button>
+            </div>
+          </div>
+          <div class="field">
+            <label>Имя</label>
+            <input type="text" name="name" placeholder="Как к вам обращаться" required />
+          </div>
+          <div class="field">
+            <label>Телефон</label>
+            <input type="tel" name="phone" placeholder="+7 ___ ___-__-__" required />
+          </div>
+          <div class="field">
+            <label>Тип объекта</label>
+            <select name="object_type">
+              <option>Квартира</option>
+              <option>Загородный дом</option>
+              <option>Резиденция</option>
+              <option>Общественное пространство</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Комментарий</label>
+            <textarea name="comment" placeholder="Площадь, этап строительства, что хотите автоматизировать"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary submit">Отправить заявку<span class="arr">→</span></button>
+          <div class="note">Нажимая кнопку, вы соглашаетесь с политикой обработки данных</div>
+          {% if contact_form_error %}
+          <div class="form-error">{{ contact_form_error }}</div>
+          {% elif contact_form_success %}
+          <div class="form-ok server"><div class="big">Заявка отправлена</div><p>Свяжемся с вами в течение рабочего дня и подготовим предварительную смету.</p></div>
+          {% endif %}
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== VIDEO BLOCK ===================== -->
+<section class="videoblock" id="video">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">IQworks в движении</div>
+      <h2>Посмотрите, как живёт умный дом</h2>
+      <p>Фильм о наших объектах: как свет, климат и сценарии работают в реальных интерьерах. Перетащите постер или вставьте ссылку на видео.</p>
+    </div>
+    <div class="video-frame reveal" id="videoFrame">
+      <div class="poster" id="videoPoster">
+        <image-slot id="videoCover" placeholder="Постер видео · 16:9" shape="rect"></image-slot>
+      </div>
+      <div class="video-play" id="videoPlay" role="button" aria-label="Смотреть">
+        <svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+      <div class="video-cap">
+        <div class="t">Резиденция в Барвихе · 820 м²</div>
+        <div class="s">Полный цикл KNX · 4 мин</div>
+      </div>
+    </div>
+    <div class="video-hint">Нажмите на кнопку, чтобы вставить ссылку на YouTube/Vimeo, или перетащите постер в кадр</div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-col footer-brand">
+        <svg viewBox="0 0 296 160" style="height:34px;width:auto;" xmlns="http://www.w3.org/2000/svg">
+          <path d="M 32 48 L 16 48 L 16 116 L 32 116" fill="none" stroke="#FF5B2E" stroke-width="6" stroke-linecap="square"/>
+          <text x="30" y="82" fill="#F4F2EC" dominant-baseline="central" style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:58px;">IQ</text>
+          <path d="M 95 48 L 111 48 L 111 116 L 95 116" fill="none" stroke="#FF5B2E" stroke-width="6" stroke-linecap="square"/>
+          <text x="127" y="82" fill="#F4F2EC" dominant-baseline="central" style="font-family:'Inter',sans-serif;font-weight:600;font-size:54px;letter-spacing:-1.5px;">works</text>
+        </svg>
+        <p>Инженерия умного дома на стандарте KNX. Проектирование, монтаж и поддержка систем автоматизации с 2014 года.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Разделы</h4>
+        <a href="#why">Почему KNX</a>
+        <a href="#scenarios">Сценарии</a>
+        <a href="#portfolio">Портфолио</a>
+        <a href="#process">Процесс</a>
+      </div>
+      <div class="footer-col">
+        <h4>Услуги</h4>
+        <a href="#contact">Проектирование</a>
+        <a href="#contact">Монтаж и наладка</a>
+        <a href="#contact">Программирование</a>
+        <a href="#contact">Сервис и поддержка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <a href="tel:+79262821982">+7 926 282 19 82</a>
+        <a href="mailto:info@iqworks.ru">info@iqworks.ru</a>
+        <a href="#contact">Москва, Зеленый проспект 5/12с1</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="copy">© 2026 IQworks — умные дома KNX</span>
+      <span class="copy">Сделано как один организм</span>
+    </div>
+  </div>
+</footer>
+
+
+
+<script>
+// @ds-adherence-ignore -- omelette starter scaffold (raw elements/hex/px by design)
+/* BEGIN USAGE */
+/**
+ * <image-slot> — user-fillable image placeholder.
+ *
+ * Drop this into a deck, mockup, or page wherever you want the user to
+ * supply an image. You control the slot's shape and size; the user fills it
+ * by dragging an image file onto it (or clicking to browse). The dropped
+ * image persists across reloads via a .image-slots.state.json sidecar —
+ * same read-via-fetch / write-via-window.omelette pattern as
+ * design_canvas.jsx, so the filled slot shows on share links, downloaded
+ * zips, and PPTX export. Outside the omelette runtime the slot is read-only.
+ *
+ * The host bridge only allows sidecar writes at the project root, so the
+ * HTML that uses this component is assumed to live at the project root too
+ * (same constraint as design_canvas.jsx).
+ *
+ * Attributes:
+ *   id           Persistence key. REQUIRED for the drop to survive reload —
+ *                every slot on the page needs a distinct id.
+ *   shape        'rect' | 'rounded' | 'circle' | 'pill'   (default 'rounded')
+ *                'circle' applies 50% border-radius; on a non-square slot
+ *                that's an ellipse — set equal width and height for a true
+ *                circle.
+ *   radius       Corner radius in px for 'rounded'.       (default 12)
+ *   mask         Any CSS clip-path value. Overrides `shape` — use this for
+ *                hexagons, blobs, arbitrary polygons.
+ *   fit          object-fit: cover | contain | fill.       (default 'cover')
+ *                With cover (the default) double-clicking the filled slot
+ *                enters a reframe mode: the whole image spills past the mask
+ *                (translucent outside, opaque inside), drag to reposition,
+ *                corner-drag to scale. The crop persists alongside the image
+ *                in the sidecar. contain/fill stay static.
+ *   position     object-position for fit=contain|fill.     (default '50% 50%')
+ *   placeholder  Empty-state caption.                      (default 'Drop an image')
+ *   src          Optional initial/fallback image URL. A user drop overrides
+ *                it; clearing the drop reveals src again.
+ *
+ * Size and layout come from ordinary CSS on the element — width/height
+ * inline or from a parent grid — so it composes with any layout.
+ *
+ * Usage:
+ *   <image-slot id="hero"   style="width:800px;height:450px" shape="rounded" radius="20"
+ *               placeholder="Drop a hero image"></image-slot>
+ *   <image-slot id="avatar" style="width:120px;height:120px" shape="circle"></image-slot>
+ *   <image-slot id="kite"   style="width:300px;height:300px"
+ *               mask="polygon(50% 0, 100% 50%, 50% 100%, 0 50%)"></image-slot>
+ */
+/* END USAGE */
+
+(() => {
+  const STATE_FILE = '.image-slots.state.json';
+  // 2× a ~600px slot in a 1920-wide deck — retina-sharp without making the
+  // sidecar enormous. A 1200px WebP at q=0.85 is ~150-300KB.
+  const MAX_DIM = 1200;
+  // Raster formats only. SVG is excluded (can carry script; createImageBitmap
+  // on SVG blobs is inconsistent). GIF is excluded because the canvas
+  // re-encode keeps only the first frame, so an animated GIF would silently
+  // go still — better to reject than surprise.
+  const ACCEPT = ['image/png', 'image/jpeg', 'image/webp', 'image/avif'];
+
+  // ── Shared sidecar store ────────────────────────────────────────────────
+  // One fetch + immediate write-on-change for every <image-slot> on the
+  // page. Reads via fetch() so viewing works anywhere the HTML and sidecar
+  // are served together; writes go through window.omelette.writeFile, which
+  // the host allowlists to *.state.json basenames only.
+  const subs = new Set();
+  let slots = {};
+  // ids explicitly cleared before the sidecar fetch resolved — otherwise
+  // the merge below can't tell "never set" from "just deleted" and would
+  // resurrect the sidecar's stale value.
+  const tombstones = new Set();
+  let loaded = false;
+  let loadP = null;
+
+  function load() {
+    if (loadP) return loadP;
+    loadP = fetch(STATE_FILE)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => {
+        // Merge: sidecar loses to any in-memory change that raced ahead of
+        // the fetch (drop or clear) so neither is clobbered by hydration.
+        if (j && typeof j === 'object') {
+          const merged = Object.assign({}, j, slots);
+          // A framing-only write that raced ahead of hydration must not
+          // drop a user image that's only on disk — inherit u from the
+          // sidecar for any in-memory entry that lacks one.
+          for (const k in slots) {
+            if (merged[k] && !merged[k].u && j[k]) {
+              merged[k].u = typeof j[k] === 'string' ? j[k] : j[k].u;
+            }
+          }
+          for (const id of tombstones) delete merged[id];
+          slots = merged;
+        }
+        tombstones.clear();
+      })
+      .catch(() => {})
+      .then(() => { loaded = true; subs.forEach((fn) => fn()); });
+    return loadP;
+  }
+
+  // Serialize writes so two near-simultaneous drops on different slots
+  // can't reorder at the backend and leave the sidecar with only the
+  // first. A save requested mid-flight just marks dirty and re-fires on
+  // completion with the then-current slots.
+  let saving = false;
+  let saveDirty = false;
+  function save() {
+    if (saving) { saveDirty = true; return; }
+    const w = window.omelette && window.omelette.writeFile;
+    if (!w) return;
+    saving = true;
+    Promise.resolve(w(STATE_FILE, JSON.stringify(slots)))
+      .catch(() => {})
+      .then(() => { saving = false; if (saveDirty) { saveDirty = false; save(); } });
+  }
+
+  const S_MAX = 5;
+  const clampS = (s) => Math.max(1, Math.min(S_MAX, s));
+
+  // Normalize a stored slot value. Pre-reframe sidecars stored a bare
+  // data-URL string; newer ones store {u, s, x, y}. Either shape is valid.
+  function getSlot(id) {
+    const v = slots[id];
+    if (!v) return null;
+    return typeof v === 'string' ? { u: v, s: 1, x: 0, y: 0 } : v;
+  }
+
+  function setSlot(id, val) {
+    if (!id) return;
+    if (val) { slots[id] = val; tombstones.delete(id); }
+    else { delete slots[id]; if (!loaded) tombstones.add(id); }
+    subs.forEach((fn) => fn());
+    // A drop is rare + high-value — write immediately so nav-away can't lose
+    // it. Gate on the initial read so we don't overwrite a sidecar we haven't
+    // merged yet; the merge in load() keeps this change once the read lands.
+    if (loaded) save(); else load().then(save);
+  }
+
+  // ── Image downscale ─────────────────────────────────────────────────────
+  // Encode through a canvas so the sidecar carries resized bytes, not the
+  // raw upload. Longest side is capped at 2× the slot's rendered width
+  // (retina) and at MAX_DIM. WebP keeps alpha and is ~10× smaller than PNG
+  // for photos, so there's no need for per-image format picking.
+  async function toDataUrl(file, targetW) {
+    const bitmap = await createImageBitmap(file);
+    try {
+      const cap = Math.min(MAX_DIM, Math.max(1, Math.round(targetW * 2)) || MAX_DIM);
+      const scale = Math.min(1, cap / Math.max(bitmap.width, bitmap.height));
+      const w = Math.max(1, Math.round(bitmap.width * scale));
+      const h = Math.max(1, Math.round(bitmap.height * scale));
+      const canvas = document.createElement('canvas');
+      canvas.width = w; canvas.height = h;
+      canvas.getContext('2d').drawImage(bitmap, 0, 0, w, h);
+      return canvas.toDataURL('image/webp', 0.85);
+    } finally {
+      bitmap.close && bitmap.close();
+    }
+  }
+
+  // ── Custom element ──────────────────────────────────────────────────────
+  const stylesheet =
+    ':host{display:inline-block;position:relative;vertical-align:top;' +
+    '  font:13px/1.3 system-ui,-apple-system,sans-serif;color:rgba(0,0,0,.55);width:240px;height:160px}' +
+    '.frame{position:absolute;inset:0;overflow:hidden;background:rgba(0,0,0,.04)}' +
+    // .frame img (clipped) and .spill (unclipped ghost + handles) share the
+    // same left/top/width/height in frame-%, computed by _applyView(), so the
+    // inside-mask crop and the outside-mask spill stay pixel-aligned.
+    '.frame img{position:absolute;max-width:none;transform:translate(-50%,-50%);' +
+    '  -webkit-user-drag:none;user-select:none;touch-action:none}' +
+    // Reframe mode (double-click): the full image spills past the mask. The
+    // spill layer is sized to the IMAGE bounds so its corners are where the
+    // resize handles belong. The ghost <img> inside is translucent; the real
+    // clipped <img> underneath shows the opaque in-mask crop.
+    '.spill{position:absolute;transform:translate(-50%,-50%);display:none;z-index:1;' +
+    '  cursor:grab;touch-action:none}' +
+    ':host([data-panning]) .spill{cursor:grabbing}' +
+    '.spill .ghost{position:absolute;inset:0;width:100%;height:100%;opacity:.35;' +
+    '  pointer-events:none;-webkit-user-drag:none;user-select:none;' +
+    '  box-shadow:0 0 0 1px rgba(0,0,0,.2),0 12px 32px rgba(0,0,0,.2)}' +
+    '.spill .handle{position:absolute;width:12px;height:12px;border-radius:50%;' +
+    '  background:#fff;box-shadow:0 0 0 1.5px #c96442,0 1px 3px rgba(0,0,0,.3);' +
+    '  transform:translate(-50%,-50%)}' +
+    '.spill .handle[data-c=nw]{left:0;top:0;cursor:nwse-resize}' +
+    '.spill .handle[data-c=ne]{left:100%;top:0;cursor:nesw-resize}' +
+    '.spill .handle[data-c=sw]{left:0;top:100%;cursor:nesw-resize}' +
+    '.spill .handle[data-c=se]{left:100%;top:100%;cursor:nwse-resize}' +
+    ':host([data-reframe]){z-index:10}' +
+    ':host([data-reframe]) .spill{display:block}' +
+    ':host([data-reframe]) .frame{box-shadow:0 0 0 2px #c96442}' +
+    '.empty{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;' +
+    '  justify-content:center;gap:6px;text-align:center;padding:12px;box-sizing:border-box;' +
+    '  cursor:pointer;user-select:none}' +
+    '.empty svg{opacity:.45}' +
+    '.empty .cap{max-width:90%;font-weight:500;letter-spacing:.01em}' +
+    '.empty .sub{font-size:11px}' +
+    '.empty .sub u{text-underline-offset:2px;text-decoration-color:rgba(0,0,0,.25)}' +
+    '.empty:hover .sub u{color:rgba(0,0,0,.75);text-decoration-color:currentColor}' +
+    ':host([data-over]) .frame{outline:2px solid #c96442;outline-offset:-2px;' +
+    '  background:rgba(201,100,66,.10)}' +
+    '.ring{position:absolute;inset:0;pointer-events:none;border:1.5px dashed rgba(0,0,0,.25);' +
+    '  transition:border-color .12s}' +
+    ':host([data-over]) .ring{border-color:#c96442}' +
+    ':host([data-filled]) .ring{display:none}' +
+    // Controls sit BELOW the mask (top:100%), absolutely positioned so the
+    // author-declared slot height is unaffected. The gap is padding, not a
+    // top offset, so the hover target stays contiguous with the frame.
+    '.ctl{position:absolute;top:100%;left:50%;transform:translateX(-50%);padding-top:8px;' +
+    '  display:flex;gap:6px;opacity:0;pointer-events:none;transition:opacity .12s;z-index:2;' +
+    '  white-space:nowrap}' +
+    ':host([data-filled][data-editable]:hover) .ctl,:host([data-reframe]) .ctl' +
+    '  {opacity:1;pointer-events:auto}' +
+    '.ctl button{appearance:none;border:0;border-radius:6px;padding:5px 10px;cursor:pointer;' +
+    '  background:rgba(0,0,0,.65);color:#fff;font:11px/1 system-ui,-apple-system,sans-serif;' +
+    '  backdrop-filter:blur(6px)}' +
+    '.ctl button:hover{background:rgba(0,0,0,.8)}' +
+    '.err{position:absolute;left:8px;bottom:8px;right:8px;color:#b3261e;font-size:11px;' +
+    '  background:rgba(255,255,255,.85);padding:4px 6px;border-radius:5px;pointer-events:none}';
+
+  const icon =
+    '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+    'stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' +
+    '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/>' +
+    '<path d="m21 15-5-5L5 21"/></svg>';
+
+  class ImageSlot extends HTMLElement {
+    static get observedAttributes() {
+      return ['shape', 'radius', 'mask', 'fit', 'position', 'placeholder', 'src', 'id'];
+    }
+
+    constructor() {
+      super();
+      const root = this.attachShadow({ mode: 'open' });
+      // .spill and .ctl sit OUTSIDE .frame so overflow:hidden + border-radius
+      // on the frame (circle, pill, rounded) can't clip them.
+      root.innerHTML =
+        '<style>' + stylesheet + '</style>' +
+        '<div class="frame" part="frame">' +
+        '  <img part="image" alt="" draggable="false" style="display:none">' +
+        '  <div class="empty" part="empty">' + icon +
+        '    <div class="cap"></div>' +
+        '    <div class="sub">or <u>browse files</u></div></div>' +
+        '  <div class="ring" part="ring"></div>' +
+        '</div>' +
+        '<div class="spill">' +
+        '  <img class="ghost" alt="" draggable="false">' +
+        '  <div class="handle" data-c="nw"></div><div class="handle" data-c="ne"></div>' +
+        '  <div class="handle" data-c="sw"></div><div class="handle" data-c="se"></div>' +
+        '</div>' +
+        '<div class="ctl"><button data-act="replace" title="Replace image">Replace</button>' +
+        '  <button data-act="clear" title="Remove image">Remove</button></div>' +
+        '<input type="file" accept="' + ACCEPT.join(',') + '" hidden>';
+      this._frame = root.querySelector('.frame');
+      this._ring = root.querySelector('.ring');
+      this._img = root.querySelector('.frame img');
+      this._empty = root.querySelector('.empty');
+      this._cap = root.querySelector('.cap');
+      this._sub = root.querySelector('.sub');
+      this._spill = root.querySelector('.spill');
+      this._ghost = root.querySelector('.ghost');
+      this._err = null;
+      this._input = root.querySelector('input');
+      this._depth = 0;
+      this._gen = 0;
+      this._view = { s: 1, x: 0, y: 0 };
+      this._subFn = () => this._render();
+      // Shadow-DOM listeners live with the shadow DOM — bound once here so
+      // disconnect/reconnect (e.g. React remount) doesn't stack handlers.
+      this._empty.addEventListener('click', () => this._input.click());
+      root.addEventListener('click', (e) => {
+        const act = e.target && e.target.getAttribute && e.target.getAttribute('data-act');
+        if (act === 'replace') { this._exitReframe(true); this._input.click(); }
+        if (act === 'clear') {
+          this._exitReframe(false);
+          this._gen++;
+          this._local = null;
+          if (this.id) setSlot(this.id, null); else this._render();
+        }
+      });
+      this._input.addEventListener('change', () => {
+        const f = this._input.files && this._input.files[0];
+        if (f) this._ingest(f);
+        this._input.value = '';
+      });
+      // naturalWidth/Height aren't known until load — re-apply so the cover
+      // baseline is computed from real dimensions, not the 100%×100% fallback.
+      this._img.addEventListener('load', () => this._applyView());
+      // Gated on editable + fit=cover so share links and contain/fill slots
+      // stay static.
+      this.addEventListener('dblclick', (e) => {
+        if (!this.hasAttribute('data-editable') || !this._reframes()) return;
+        e.preventDefault();
+        if (this.hasAttribute('data-reframe')) this._exitReframe(true);
+        else this._enterReframe();
+      });
+      // Pan + resize both originate on the spill layer. A handle pointerdown
+      // drives an aspect-locked resize anchored at the opposite corner; any
+      // other pointerdown on the spill pans. Offsets are frame-% so a
+      // reframed slot survives responsive resize / PPTX export.
+      this._spill.addEventListener('pointerdown', (e) => {
+        if (e.button !== 0 || !this.hasAttribute('data-reframe')) return;
+        e.preventDefault();
+        e.stopPropagation();
+        this._spill.setPointerCapture(e.pointerId);
+        const rect = this.getBoundingClientRect();
+        const fw = rect.width || 1, fh = rect.height || 1;
+        const corner = e.target.getAttribute && e.target.getAttribute('data-c');
+        let move;
+        if (corner) {
+          // Resize about the OPPOSITE corner. Viewport-px throughout (rect
+          // fw/fh, not clientWidth) so the math survives a transform:scale()
+          // ancestor — deck_stage renders slides scaled-to-fit.
+          const iw = this._img.naturalWidth || 1, ih = this._img.naturalHeight || 1;
+          const base = Math.max(fw / iw, fh / ih);
+          const sx = corner.includes('e') ? 1 : -1;
+          const sy = corner.includes('s') ? 1 : -1;
+          const s0 = this._view.s;
+          const w0 = iw * base * s0, h0 = ih * base * s0;
+          const cx0 = (50 + this._view.x) / 100 * fw;
+          const cy0 = (50 + this._view.y) / 100 * fh;
+          const ox = cx0 - sx * w0 / 2, oy = cy0 - sy * h0 / 2;
+          const diag0 = Math.hypot(w0, h0);
+          const ux = sx * w0 / diag0, uy = sy * h0 / diag0;
+          move = (ev) => {
+            const proj = (ev.clientX - rect.left - ox) * ux +
+                         (ev.clientY - rect.top - oy) * uy;
+            const s = clampS(s0 * proj / diag0);
+            const d = diag0 * s / s0;
+            this._view.s = s;
+            this._view.x = (ox + ux * d / 2) / fw * 100 - 50;
+            this._view.y = (oy + uy * d / 2) / fh * 100 - 50;
+            this._clampView();
+            this._applyView();
+          };
+        } else {
+          this.setAttribute('data-panning', '');
+          const start = { px: e.clientX, py: e.clientY, x: this._view.x, y: this._view.y };
+          move = (ev) => {
+            this._view.x = start.x + (ev.clientX - start.px) / fw * 100;
+            this._view.y = start.y + (ev.clientY - start.py) / fh * 100;
+            this._clampView();
+            this._applyView();
+          };
+        }
+        const up = () => {
+          try { this._spill.releasePointerCapture(e.pointerId); } catch {}
+          this._spill.removeEventListener('pointermove', move);
+          this._spill.removeEventListener('pointerup', up);
+          this._spill.removeEventListener('pointercancel', up);
+          this.removeAttribute('data-panning');
+          this._dragUp = null;
+        };
+        // Stashed so _exitReframe (Escape / outside-click mid-drag) can
+        // tear the capture + listeners down synchronously.
+        this._dragUp = up;
+        this._spill.addEventListener('pointermove', move);
+        this._spill.addEventListener('pointerup', up);
+        this._spill.addEventListener('pointercancel', up);
+      });
+      // Wheel zoom stays available inside reframe mode as a trackpad nicety —
+      // zooms toward the cursor (offset' = cursor·(1-k) + offset·k).
+      this.addEventListener('wheel', (e) => {
+        if (!this.hasAttribute('data-reframe')) return;
+        e.preventDefault();
+        const r = this.getBoundingClientRect();
+        const cx = (e.clientX - r.left) / r.width * 100 - 50;
+        const cy = (e.clientY - r.top) / r.height * 100 - 50;
+        const prev = this._view.s;
+        const next = clampS(prev * Math.pow(1.0015, -e.deltaY));
+        if (next === prev) return;
+        const k = next / prev;
+        this._view.s = next;
+        this._view.x = cx * (1 - k) + this._view.x * k;
+        this._view.y = cy * (1 - k) + this._view.y * k;
+        this._clampView();
+        this._applyView();
+      }, { passive: false });
+    }
+
+    connectedCallback() {
+      // Warn once per page — an id-less slot works for the session but
+      // cannot persist, and two id-less slots would share nothing.
+      if (!this.id && !ImageSlot._warned) {
+        ImageSlot._warned = true;
+        console.warn('<image-slot> without an id will not persist its dropped image.');
+      }
+      this.addEventListener('dragenter', this);
+      this.addEventListener('dragover', this);
+      this.addEventListener('dragleave', this);
+      this.addEventListener('drop', this);
+      subs.add(this._subFn);
+      // width%/height% in _applyView encode the frame aspect at call time —
+      // a host resize (responsive grid, pane divider) would stretch the
+      // image until the next _render. Re-render on size change: _render()
+      // re-seeds _view from stored before clamp/apply, so a shrink→grow
+      // cycle round-trips instead of ratcheting x/y toward the narrower
+      // frame's clamp range.
+      this._ro = new ResizeObserver(() => this._render());
+      this._ro.observe(this);
+      load();
+      this._render();
+    }
+
+    disconnectedCallback() {
+      subs.delete(this._subFn);
+      this.removeEventListener('dragenter', this);
+      this.removeEventListener('dragover', this);
+      this.removeEventListener('dragleave', this);
+      this.removeEventListener('drop', this);
+      if (this._ro) { this._ro.disconnect(); this._ro = null; }
+      this._exitReframe(false);
+    }
+
+    _enterReframe() {
+      if (this.hasAttribute('data-reframe')) return;
+      this.setAttribute('data-reframe', '');
+      this._applyView();
+      // Close on click outside (the spill handler stopPropagation()s so
+      // in-image drags don't reach this) and on Escape. Listeners are held
+      // on the instance so _exitReframe / disconnectedCallback can detach
+      // exactly what was attached.
+      this._outside = (e) => {
+        if (e.composedPath && e.composedPath().includes(this)) return;
+        this._exitReframe(true);
+      };
+      this._esc = (e) => { if (e.key === 'Escape') this._exitReframe(true); };
+      document.addEventListener('pointerdown', this._outside, true);
+      document.addEventListener('keydown', this._esc, true);
+    }
+
+    _exitReframe(commit) {
+      if (!this.hasAttribute('data-reframe')) return;
+      if (this._dragUp) this._dragUp();
+      this.removeAttribute('data-reframe');
+      this.removeAttribute('data-panning');
+      if (this._outside) document.removeEventListener('pointerdown', this._outside, true);
+      if (this._esc) document.removeEventListener('keydown', this._esc, true);
+      this._outside = this._esc = null;
+      if (commit) this._commitView();
+    }
+
+    attributeChangedCallback() { if (this.shadowRoot) this._render(); }
+
+    // handleEvent — one listener object for all four drag events keeps the
+    // add/remove symmetric and the depth counter correct.
+    handleEvent(e) {
+      if (e.type === 'dragenter' || e.type === 'dragover') {
+        // Without preventDefault the browser never fires 'drop'.
+        e.preventDefault();
+        e.stopPropagation();
+        if (e.dataTransfer) e.dataTransfer.dropEffect = 'copy';
+        if (e.type === 'dragenter') this._depth++;
+        this.setAttribute('data-over', '');
+      } else if (e.type === 'dragleave') {
+        // dragenter/leave fire for every descendant crossing — count depth
+        // so hovering the icon inside the empty state doesn't flicker.
+        if (--this._depth <= 0) { this._depth = 0; this.removeAttribute('data-over'); }
+      } else if (e.type === 'drop') {
+        e.preventDefault();
+        e.stopPropagation();
+        this._depth = 0;
+        this.removeAttribute('data-over');
+        const f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+        if (f) this._ingest(f);
+      }
+    }
+
+    async _ingest(file) {
+      this._setError(null);
+      if (!file || ACCEPT.indexOf(file.type) < 0) {
+        this._setError('Drop a PNG, JPEG, WebP, or AVIF image.');
+        return;
+      }
+      // toDataUrl can take hundreds of ms on a large photo. A Clear or a
+      // newer drop during that window would be clobbered when this await
+      // resumes — bump + capture a generation so stale encodes bail.
+      const gen = ++this._gen;
+      try {
+        const w = this.clientWidth || this.offsetWidth || MAX_DIM;
+        const url = await toDataUrl(file, w);
+        if (gen !== this._gen) return;
+        // Only exit reframe once the new image is in hand — a rejected type
+        // or decode failure leaves the in-progress crop untouched.
+        this._exitReframe(false);
+        const val = { u: url, s: 1, x: 0, y: 0 };
+        setSlot(this.id || '', val);
+        // Keep a session-local copy for id-less slots so the drop still
+        // shows, even though it cannot persist.
+        if (!this.id) { this._local = val; this._render(); }
+      } catch (err) {
+        if (gen !== this._gen) return;
+        this._setError('Could not read that image.');
+        console.warn('<image-slot> ingest failed:', err);
+      }
+    }
+
+    _setError(msg) {
+      if (this._err) { this._err.remove(); this._err = null; }
+      if (!msg) return;
+      const d = document.createElement('div');
+      d.className = 'err'; d.textContent = msg;
+      this.shadowRoot.appendChild(d);
+      this._err = d;
+      setTimeout(() => { if (this._err === d) { d.remove(); this._err = null; } }, 3000);
+    }
+
+    // Reframing (pan/resize) is only meaningful for fit=cover — contain/fill
+    // keep the old object-fit path and double-click is a no-op.
+    _reframes() {
+      return this.hasAttribute('data-filled') &&
+        (this.getAttribute('fit') || 'cover') === 'cover';
+    }
+
+    // Cover-baseline geometry, shared by clamp/apply/resize. Null until the
+    // img has loaded (naturalWidth is 0 before that) or when the slot has no
+    // layout box — ResizeObserver fires with a 0×0 rect under display:none,
+    // and clamping against a degenerate 1×1 frame would silently pull the
+    // stored pan toward zero.
+    _geom() {
+      const iw = this._img.naturalWidth, ih = this._img.naturalHeight;
+      const fw = this.clientWidth, fh = this.clientHeight;
+      if (!iw || !ih || !fw || !fh) return null;
+      return { iw, ih, fw, fh, base: Math.max(fw / iw, fh / ih) };
+    }
+
+    _clampView() {
+      // Pan range on each axis is half the overflow past the frame edge.
+      const g = this._geom();
+      if (!g) return;
+      const mx = Math.max(0, (g.iw * g.base * this._view.s / g.fw - 1) * 50);
+      const my = Math.max(0, (g.ih * g.base * this._view.s / g.fh - 1) * 50);
+      this._view.x = Math.max(-mx, Math.min(mx, this._view.x));
+      this._view.y = Math.max(-my, Math.min(my, this._view.y));
+    }
+
+    _applyView() {
+      const g = this._geom();
+      const fit = this.getAttribute('fit') || 'cover';
+      if (fit !== 'cover' || !g) {
+        // Non-cover, or dimensions not known yet (before img load).
+        this._img.style.width = '100%';
+        this._img.style.height = '100%';
+        this._img.style.left = '50%';
+        this._img.style.top = '50%';
+        this._img.style.objectFit = fit;
+        this._img.style.objectPosition = this.getAttribute('position') || '50% 50%';
+        return;
+      }
+      // Cover baseline: img fills the frame on its tighter axis at s=1, so
+      // pan works immediately on the overflowing axis without zooming first.
+      // Width/height and left/top are all frame-% — depends only on the
+      // frame aspect ratio, so a responsive resize keeps the same crop. The
+      // spill layer mirrors the same box so its corners = image corners.
+      const k = g.base * this._view.s;
+      const w = (g.iw * k / g.fw * 100) + '%';
+      const h = (g.ih * k / g.fh * 100) + '%';
+      const l = (50 + this._view.x) + '%';
+      const t = (50 + this._view.y) + '%';
+      this._img.style.width = w; this._img.style.height = h;
+      this._img.style.left = l; this._img.style.top = t;
+      this._img.style.objectFit = '';
+      this._spill.style.width = w; this._spill.style.height = h;
+      this._spill.style.left = l; this._spill.style.top = t;
+    }
+
+    _commitView() {
+      const v = { s: this._view.s, x: this._view.x, y: this._view.y };
+      if (this._userUrl) v.u = this._userUrl;
+      // Framing-only (no u) persists too so an author-src slot remembers its
+      // crop; clearing the sidecar still falls through to src=.
+      if (this.id) setSlot(this.id, v);
+      else { this._local = v; }
+    }
+
+    _render() {
+      // Shape / mask. Presets use border-radius so the dashed ring can
+      // follow the rounded outline; clip-path is only applied for an
+      // explicit `mask` (the ring is hidden there since a rectangle
+      // dashed border chopped by an arbitrary polygon looks broken).
+      const mask = this.getAttribute('mask');
+      const shape = (this.getAttribute('shape') || 'rounded').toLowerCase();
+      let radius = '';
+      if (shape === 'circle') radius = '50%';
+      else if (shape === 'pill') radius = '9999px';
+      else if (shape === 'rounded') {
+        const n = parseFloat(this.getAttribute('radius'));
+        radius = (Number.isFinite(n) ? n : 12) + 'px';
+      }
+      this._frame.style.borderRadius = mask ? '' : radius;
+      this._frame.style.clipPath = mask || '';
+      this._ring.style.borderRadius = mask ? '' : radius;
+      this._ring.style.display = mask ? 'none' : '';
+
+      // Controls and reframe entry gate on this so share links stay read-only.
+      const editable = !!(window.omelette && window.omelette.writeFile);
+      this.toggleAttribute('data-editable', editable);
+      this._sub.style.display = editable ? '' : 'none';
+
+      // Content. The sidecar is also writable by the agent's write_file
+      // tool, so its value isn't guaranteed canvas-originated — only accept
+      // data:image/ URLs from it. The `src` attribute is author-controlled
+      // (Claude wrote it into the HTML) so it passes through unchanged.
+      let stored = this.id ? getSlot(this.id) : this._local;
+      if (stored && stored.u && !/^data:image\//i.test(stored.u)) stored = null;
+      const srcAttr = this.getAttribute('src') || '';
+      this._userUrl = (stored && stored.u) || null;
+      const url = this._userUrl || srcAttr;
+      // Don't clobber an in-flight reframe with a store-triggered re-render.
+      if (!this.hasAttribute('data-reframe')) {
+        this._view = {
+          s: stored && Number.isFinite(stored.s) ? clampS(stored.s) : 1,
+          x: stored && Number.isFinite(stored.x) ? stored.x : 0,
+          y: stored && Number.isFinite(stored.y) ? stored.y : 0,
+        };
+      }
+      this._cap.textContent = this.getAttribute('placeholder') || 'Drop an image';
+      // Toggle via style.display — the [hidden] attribute alone loses to
+      // the display:flex / display:block rules in the stylesheet above.
+      if (url) {
+        if (this._img.getAttribute('src') !== url) {
+          this._img.src = url;
+          this._ghost.src = url;
+        }
+        this._img.style.display = 'block';
+        this._empty.style.display = 'none';
+        this.setAttribute('data-filled', '');
+        this._clampView();
+        this._applyView();
+      } else {
+        this._img.style.display = 'none';
+        this._img.removeAttribute('src');
+        this._ghost.removeAttribute('src');
+        this._empty.style.display = 'flex';
+        this.removeAttribute('data-filled');
+      }
+    }
+  }
+
+  if (!customElements.get('image-slot')) {
+    customElements.define('image-slot', ImageSlot);
+  }
+})();
+
+</script>
+<script>
+/* ============================================================
+   IQworks — site interactions
+   ============================================================ */
+(function(){
+  'use strict';
+
+  /* ---------- NAV scroll state ---------- */
+  var nav = document.querySelector('.nav');
+  function onScroll(){
+    if(window.scrollY > 40) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* ---------- mobile menu ---------- */
+  var burger = document.querySelector('.nav-burger');
+  var mobile = document.querySelector('.mobile-menu');
+  if(burger && mobile){
+    burger.addEventListener('click', function(){ mobile.classList.add('open'); });
+    mobile.querySelectorAll('a, .close').forEach(function(a){
+      a.addEventListener('click', function(){ mobile.classList.remove('open'); });
+    });
+  }
+
+  /* ---------- reveal on scroll ---------- */
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:.14, rootMargin:'0px 0px -60px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  /* ---------- animated stat counters ---------- */
+  function animateCount(el){
+    var target = parseFloat(el.getAttribute('data-count'));
+    var dec = (el.getAttribute('data-dec')==='1');
+    var dur = 1400, start = null;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts-start)/dur, 1);
+      var eased = 1 - Math.pow(1-p, 3);
+      var v = target*eased;
+      el.textContent = dec ? v.toFixed(1) : Math.round(v).toString();
+      if(p<1) requestAnimationFrame(step);
+      else el.textContent = dec ? target.toFixed(1) : target;
+    }
+    requestAnimationFrame(step);
+  }
+  var statIO = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ animateCount(e.target); statIO.unobserve(e.target); }
+    });
+  }, {threshold:.6});
+  document.querySelectorAll('[data-count]').forEach(function(el){ statIO.observe(el); });
+
+  /* ---------- portfolio filters ---------- */
+  var filters = document.querySelectorAll('.pf-filter');
+  var items = document.querySelectorAll('.pf-item');
+  filters.forEach(function(f){
+    f.addEventListener('click', function(){
+      filters.forEach(function(x){ x.classList.remove('active'); });
+      f.classList.add('active');
+      var cat = f.getAttribute('data-cat');
+      items.forEach(function(it){
+        var show = (cat==='all' || it.getAttribute('data-cat')===cat);
+        it.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  /* ============================================================
+     SCENARIOS INTERACTIVE DEMO
+     ============================================================ */
+  var SCENES = {
+    morning:{
+      name:'Утро', time:'07:30', day:'Будний день',
+      view:'linear-gradient(180deg,#ffe3b8,#ffc07f 55%,#ffae72)', viewBlur:'brightness(1.05)',
+      wallFilter:'brightness(1.12) saturate(1.05)',
+      amb:'radial-gradient(ellipse 80% 70% at 50% 20%,rgba(255,221,170,.18),transparent 70%)', ambOn:true,
+      blinds:[12,12,12],
+      spots:true, cove:true, pendant:true, floorlamp:false,
+      coveColor:'#ffcaa0', spotWarm:true,
+      tv:false, security:false,
+      z1:'21.5', z1m:'Отопление', z2:'21.0', z2m:'Комфорт', climate:'Комфорт',
+      lightsState:'3 / 4 вкл', devState:'2 активны',
+      chips:['Шторы ↑ 88%','Свет тёплый','Кофе готов']
+    },
+    day:{
+      name:'День', time:'13:00', day:'Будний день',
+      view:'linear-gradient(180deg,#a6cff2,#cfe8fc 60%,#eef7ff)', viewBlur:'brightness(1.15)',
+      wallFilter:'brightness(1.22) saturate(1.0)',
+      amb:'radial-gradient(ellipse 90% 80% at 50% 25%,rgba(210,232,255,.16),transparent 72%)', ambOn:true,
+      blinds:[6,6,6],
+      spots:false, cove:false, pendant:false, floorlamp:false,
+      coveColor:'#ffcaa0', spotWarm:true,
+      tv:false, security:false,
+      z1:'23.0', z1m:'Поддержание', z2:'22.0', z2m:'Эко', climate:'Дневной',
+      floorleds:false,
+      lightsState:'0 / 4 вкл', devState:'1 активно',
+      chips:['Дневной свет','Свет выкл','Климат 23°']
+    },
+    evening:{
+      name:'Вечер', time:'19:45', day:'Будний день',
+      view:'linear-gradient(180deg,#3a2a52,#a85a4a 55%,#ff9356)', viewBlur:'brightness(.9)',
+      wallFilter:'brightness(.92) saturate(1.08)',
+      amb:'radial-gradient(ellipse 80% 70% at 60% 30%,rgba(255,180,120,.22),transparent 72%)', ambOn:true,
+      blinds:[50,50,50],
+      spots:true, cove:true, pendant:true, floorlamp:true,
+      coveColor:'#ff9a5a', spotWarm:true,
+      tv:false, security:false,
+      z1:'22.0', z1m:'Отопление', z2:'20.5', z2m:'Эко', climate:'Комфорт',
+      lightsState:'4 / 4 вкл', devState:'2 активны',
+      chips:['Свет 72%','Шторы 50%','Климат 22°']
+    },
+    night:{
+      name:'Ночь', time:'23:30', day:'Будний день',
+      view:'linear-gradient(180deg,#070d1c,#10203f 60%,#1a2c4d)', viewBlur:'brightness(.6)',
+      wallFilter:'brightness(.55) saturate(.9)',
+      amb:'radial-gradient(ellipse 70% 60% at 55% 35%,rgba(255,170,110,.14),transparent 72%)', ambOn:true,
+      blinds:[97,97,97],
+      spots:false, cove:true, pendant:false, floorlamp:true,
+      coveColor:'#ff8a4a', spotWarm:true,
+      tv:false, security:true,
+      z1:'20.0', z1m:'Ночь', z2:'18.5', z2m:'Сон', climate:'Ночь',
+      lightsState:'2 / 4 вкл', devState:'1 активно',
+      chips:['Шторы ↓','Свет 16%','Охрана периметр']
+    },
+    cinema:{
+      name:'Кино', time:'21:10', day:'Выходной',
+      view:'linear-gradient(180deg,#050409,#0a0810)', viewBlur:'brightness(.35)',
+      wallFilter:'brightness(.42) saturate(1.2)',
+      amb:'radial-gradient(ellipse 80% 70% at 50% 40%,rgba(90,120,255,.18),transparent 72%)', ambOn:true,
+      blinds:[100,100,100],
+      spots:false, cove:true, pendant:false, floorlamp:false,
+      coveColor:'#5a6cff', spotWarm:false,
+      tv:true, security:false,
+      z1:'21.0', z1m:'Комфорт', z2:'20.0', z2m:'Эко', climate:'Комфорт',
+      lightsState:'1 / 4 вкл', devState:'1 активно',
+      chips:['ТВ включён','Шторы ↓','Свет 6%']
+    },
+    away:{
+      name:'Охрана', time:'10:00', day:'Никого нет дома',
+      view:'linear-gradient(180deg,#8f9398,#c2c6cb)', viewBlur:'brightness(.8) grayscale(.35)',
+      wallFilter:'brightness(.7) saturate(.6)',
+      amb:'none', ambOn:false,
+      blinds:[78,40,78],
+      spots:false, cove:false, pendant:false, floorlamp:false,
+      coveColor:'#ff8a4a', spotWarm:true,
+      tv:false, security:true,
+      z1:'18.0', z1m:'Эко', z2:'17.0', z2m:'Эко', climate:'Эко',
+      lightsState:'0 / 4 вкл', devState:'2 активны',
+      chips:['Охрана ВКЛ','Имитация присутствия','Климат эко 18°']
+    }
+  };
+
+  var demo = document.querySelector('#demo');
+  if(demo){
+    var qa = function(sel){ return demo.querySelectorAll(sel); };
+    var q = function(sel){ return demo.querySelector(sel); };
+    var views = qa('[data-view]');
+    var blindEls = [q('[data-blind="0"]'), q('[data-blind="1"]'), q('[data-blind="2"]')];
+    var spotEls = qa('.spot');
+    var coveEl = q('[data-el="cove"]');
+    var pendantEl = q('[data-el="pendant"]');
+    var floorlampEl = q('[data-el="floorlamp"]');
+    var floorledsEl = q('[data-el="floorleds"]');
+    var ambEl = q('[data-el="amb"]');
+    var wallEl = q('.wall');
+    var tvEl = q('[data-el="tv"]');
+    var tvFeed = q('[data-el="tvfeed"]');
+    var chipsBox = q('.scene-chips');
+    var timeT = q('.scene-time .t');
+    var timeD = q('.scene-time .d');
+    var panelScene = q('.panel h3');
+    var lightsState = q('[data-el="lights-state"]');
+    var climateState = q('[data-el="climate-state"]');
+    var devState = q('[data-el="dev-state"]');
+    var z1t = q('[data-el="z1t"]'), z1m = q('[data-el="z1m"]');
+    var z2t = q('[data-el="z2t"]'), z2m = q('[data-el="z2m"]');
+    var lightBtns = qa('.light-btn');
+    var devBtns = qa('.dev-btn');
+
+    // current toggle state (overridable by user, reset per scene)
+    var state = { spots:true, cove:true, pendant:true, floorlamp:false, floorleds:true, tv:false, blinds:true, security:true };
+
+    function paintTemp(el, val){ el.innerHTML = val + '<span class="u">°</span>'; }
+
+    function renderLights(){
+      // spots
+      spotEls.forEach(function(s){ s.classList.toggle('on', state.spots); });
+      // cove
+      coveEl.style.opacity = state.cove ? 1 : 0;
+      // pendant
+      pendantEl.style.background = state.pendant ? '#ffe9c8' : '#2a261d';
+      pendantEl.style.boxShadow = state.pendant ? '0 0 30px 6px rgba(255,210,150,.7)' : 'none';
+      // floorlamp
+      floorlampEl.style.background = state.floorlamp ? '#ffd9a8' : '#2a261d';
+      floorlampEl.style.boxShadow = state.floorlamp ? '0 0 46px 8px rgba(255,190,120,.6)' : 'none';
+      // courtesy floor LEDs
+      if(floorledsEl) floorledsEl.classList.toggle('on', !!state.floorleds);
+      // toggle buttons
+      lightBtns.forEach(function(b){
+        var k = b.getAttribute('data-light');
+        b.classList.toggle('on', !!state[k]);
+        var lv = b.querySelector('.lv');
+        if(lv){ lv.textContent = state[k] ? (k==='spots'?'60%':k==='cove'?'45%':k==='pendant'?'70%':k==='floorleds'?'20%':'55%') : 'выкл'; }
+      });
+      var onCount = ['spots','cove','pendant','floorlamp','floorleds'].filter(function(k){return state[k];}).length;
+      lightsState.textContent = onCount + ' / 5 вкл';
+    }
+
+    function renderDevices(){
+      tvEl.classList.toggle('on', state.tv);
+      devBtns.forEach(function(b){
+        var k = b.getAttribute('data-dev');
+        b.classList.toggle('on', !!state[k]);
+      });
+      var dc = ['tv','blinds','security'].filter(function(k){return state[k];}).length;
+      devState.textContent = dc + (dc===1?' активно':' активны');
+    }
+
+    function applyScene(key){
+      var s = SCENES[key];
+      if(!s) return;
+      // views (all 3 windows)
+      views.forEach(function(v){ v.style.background = s.view; v.style.filter = s.viewBlur; });
+      // blinds per-window
+      blindEls.forEach(function(b,i){ if(b) b.style.height = (s.blinds[i]!=null?s.blinds[i]:s.blinds[0]) + '%'; });
+      // wall + ambient
+      if(wallEl) wallEl.style.filter = s.wallFilter;
+      ambEl.style.background = s.amb;
+      ambEl.style.opacity = s.ambOn ? 1 : 0;
+      // cove color
+      coveEl.style.boxShadow = '0 10px 30px 3px ' + (s.coveColor||'#ff9a5a');
+      coveEl.style.background = s.coveColor || '#ff9a5a';
+      // spot warmth
+      spotEls.forEach(function(sp){
+        var dot = sp.querySelector(':scope'); // noop
+      });
+      // tv feed tint
+      tvFeed.style.background = s.spotWarm
+        ? 'linear-gradient(135deg,#1a2b5c,#3a5ca8 50%,#7a4a9a)'
+        : 'linear-gradient(135deg,#0a1230,#243a8a 50%,#5a3a9a)';
+      // set state from scene
+      state.spots = s.spots; state.cove = s.cove; state.pendant = s.pendant;
+      state.floorlamp = s.floorlamp; state.tv = s.tv; state.security = s.security;
+      state.floorleds = (s.floorleds != null) ? s.floorleds : true;
+      state.blinds = true;
+      renderLights();
+      renderDevices();
+      // climate
+      paintTemp(z1t, s.z1); z1m.textContent = s.z1m;
+      paintTemp(z2t, s.z2); z2m.textContent = s.z2m;
+      climateState.textContent = s.climate;
+      // header
+      panelScene.textContent = 'Сценарий · ' + s.name;
+      timeT.textContent = s.time;
+      timeD.textContent = s.day;
+      // chips
+      chipsBox.innerHTML = '';
+      s.chips.forEach(function(c){
+        var d = document.createElement('div');
+        d.className = 'chip-live';
+        d.innerHTML = '<span class="dot"></span>' + c;
+        chipsBox.appendChild(d);
+      });
+    }
+
+    // scene buttons
+    var btns = qa('.scene-btn');
+    btns.forEach(function(b){
+      b.addEventListener('click', function(){
+        btns.forEach(function(x){ x.classList.remove('active'); });
+        b.classList.add('active');
+        applyScene(b.getAttribute('data-scene'));
+      });
+    });
+    // individual light toggles
+    lightBtns.forEach(function(b){
+      b.addEventListener('click', function(){
+        var k = b.getAttribute('data-light');
+        state[k] = !state[k];
+        renderLights();
+      });
+    });
+    // device toggles
+    devBtns.forEach(function(b){
+      b.addEventListener('click', function(){
+        var k = b.getAttribute('data-dev');
+        state[k] = !state[k];
+        if(k==='blinds'){
+          var target = state.blinds ? 50 : 100;
+          blindEls.forEach(function(bl){ if(bl) bl.style.height = target + '%'; });
+        }
+        renderDevices();
+      });
+    });
+
+    // init
+    applyScene('evening');
+    var evBtn = q('[data-scene="evening"]');
+    if(evBtn) evBtn.classList.add('active');
+  }
+
+  /* ---------- video block ---------- */
+  var videoPlay = document.querySelector('#videoPlay');
+  var videoFrame = document.querySelector('#videoFrame');
+  if(videoPlay && videoFrame){
+    videoPlay.addEventListener('click', function(){
+      var url = window.prompt('Вставьте ссылку на видео (YouTube / Vimeo / mp4):', 'https://www.youtube.com/watch?v=');
+      if(!url) return;
+      var embed = '';
+      var yt = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/))([\w-]{11})/);
+      var vm = url.match(/vimeo\.com\/(\d+)/);
+      if(yt){ embed = 'https://www.youtube.com/embed/'+yt[1]+'?autoplay=1'; }
+      else if(vm){ embed = 'https://player.vimeo.com/video/'+vm[1]+'?autoplay=1'; }
+      if(embed){
+        videoFrame.innerHTML = '<iframe src="'+embed+'" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
+      } else if(/\.mp4($|\?)/i.test(url)){
+        videoFrame.innerHTML = '<video src="'+url+'" controls autoplay playsinline></video>';
+      } else {
+        alert('Не удалось распознать ссылку. Поддерживаются YouTube, Vimeo и .mp4');
+      }
+    });
+  }
+
+  /* ---------- cost calculator ---------- */
+  var calc = document.querySelector('#calc-widget');
+  if(calc){
+    var areaInput = calc.querySelector('#calc-area');
+    var areaVal = calc.querySelector('[data-el="area-val"]');
+    var typeBtns = calc.querySelectorAll('[data-group="type"] button');
+    var levelBtns = calc.querySelectorAll('[data-group="level"] button');
+    var sysOpts = calc.querySelectorAll('[data-group="systems"] .opt');
+    var elAmount = calc.querySelector('[data-el="amount"]');
+    var elRange = calc.querySelector('[data-el="range"]');
+    var elEq = calc.querySelector('[data-el="b-eq"]');
+    var elMount = calc.querySelector('[data-el="b-mount"]');
+    var elProg = calc.querySelector('[data-el="b-prog"]');
+
+    function fmt(n){
+      n = Math.round(n/1000)*1000;
+      return n.toLocaleString('ru-RU') + ' ₽';
+    }
+    function activeK(btns){
+      var b = [].filter.call(btns, function(x){return x.classList.contains('active');})[0];
+      return b ? parseFloat(b.getAttribute('data-k')) : 1;
+    }
+    function recalc(){
+      var area = parseFloat(areaInput.value);
+      areaVal.textContent = area + ' м²';
+      // orange fill for the travelled part of the slider
+      var pct = (area - areaInput.min) / (areaInput.max - areaInput.min) * 100;
+      areaInput.style.background = 'linear-gradient(90deg, var(--orange) 0%, var(--orange) ' + pct + '%, #fff ' + pct + '%, #fff 100%)';
+      var typeK = activeK(typeBtns);
+      var levelK = activeK(levelBtns);
+      // base equipment rub per m² summed across selected systems
+      var perM2 = 0;
+      sysOpts.forEach(function(o){
+        if(o.classList.contains('on')) perM2 += parseFloat(o.getAttribute('data-rub'));
+      });
+      // equipment cost
+      var equip = perM2 * area * levelK * typeK;
+      // economies of scale: larger area slightly cheaper per m²
+      var scale = area > 300 ? 0.92 : (area > 150 ? 0.96 : 1);
+      equip *= scale;
+      // works ~ 55% of equipment, programming ~ 22%
+      var mount = equip * 0.55;
+      var prog = equip * 0.22;
+      var total = equip + mount + prog;
+      if(perM2 === 0){
+        elAmount.textContent = 'Выберите системы';
+        elRange.textContent = 'нужна хотя бы одна система';
+        elEq.textContent = elMount.textContent = elProg.textContent = '—';
+        return;
+      }
+      elAmount.textContent = '≈ ' + fmt(total);
+      var lo = total * 0.7, hi = total * 1.3;
+      elRange.textContent = 'реально где-то ' + fmt(lo) + ' — ' + fmt(hi);
+      elEq.textContent = fmt(equip);
+      elMount.textContent = fmt(mount);
+      elProg.textContent = fmt(prog);
+    }
+
+    areaInput.addEventListener('input', recalc);
+    [typeBtns, levelBtns].forEach(function(group){
+      group.forEach(function(b){
+        b.addEventListener('click', function(){
+          group.forEach(function(x){ x.classList.remove('active'); });
+          b.classList.add('active');
+          recalc();
+        });
+      });
+    });
+    sysOpts.forEach(function(o){
+      o.addEventListener('click', function(){ o.classList.toggle('on'); recalc(); });
+    });
+    recalc();
+  }
+
+  /* ---------- form ---------- */
+  var form = document.querySelector('#leadForm');
+  if(form){
+    // audience segmented
+    form.querySelectorAll('.seg button').forEach(function(b){
+      b.addEventListener('click', function(e){
+        e.preventDefault();
+        var grp = b.parentElement;
+        grp.querySelectorAll('button').forEach(function(x){ x.classList.remove('active'); });
+        b.classList.add('active');
+        var audienceInput = document.getElementById('audienceField');
+        if(audienceInput){
+          audienceInput.value = b.textContent.trim();
+        }
+      });
+    });
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var wrap = form.parentElement;
+      fetch(form.action || window.location.href, {
+        method: 'POST',
+        body: new FormData(form),
+        credentials: 'same-origin',
+        headers: {
+          'X-Requested-With': 'XMLHttpRequest'
+        }
+      }).then(function(response){
+        if(!response.ok){
+          return response.json().then(function(data){
+            throw new Error(data.message || 'Ошибка отправки заявки');
+          });
+        }
+        return response.json();
+      }).then(function(){
+        form.style.display='none';
+        var ok = document.createElement('div');
+        ok.className='form-ok';
+        ok.innerHTML = '<svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#FF5B2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg>'+
+          '<div class="big">Заявка отправлена</div><p>Свяжемся с вами в течение рабочего дня и подготовим предварительную смету.</p>';
+        wrap.appendChild(ok);
+      }).catch(function(err){
+        var error = form.querySelector('.form-error');
+        if(!error){
+          error = document.createElement('div');
+          error.className = 'form-error';
+          form.appendChild(error);
+        }
+        error.textContent = err.message;
+      });
+    });
+  }
+
+  /* ---------- live clock in nav (subtle tech detail) ---------- */
+  // (kept minimal — no clutter)
+
+})();
+
+</script>
+</body>
+</html>
